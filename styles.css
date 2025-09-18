@@ -1,0 +1,43 @@
+.title {
+    font-size: 34px;
+    font-weight: 700;
+    color:rgb(255, 255, 255);
+}
+.flex {
+    display: flex;
+    gap: 50px;
+}
+.cart {
+    border: 1px solid rgba(0, 183, 255, 0.192);
+    border-radius: 20px;
+    padding: 24px;
+    width: 300px;
+}
+.subtitle {
+    font-size:18px;
+    color: rgb(255, 255, 255);
+    font-weight:700;
+}
+.text {
+    font-size: 14px;
+    opacity:80%;
+    color: aliceblue;
+}
+body{
+    background-image: url('https://imageio.forbes.com/specials-images/imageserve/66cfe10e69d0fd57744acc0b/New-York-City-Skyline-and-Statue-of-Liberty-at-Dusk/0x0.jpg?format=jpg&height=1213&width=1845');
+    background-size: cover;
+}
+.tompost{
+    position: fixed; 
+    z-index: 9999; 
+    top: 0; 
+    left: 0;
+}
+.rightpic{
+    float: right; 
+    margin: 0 0 5px 5px; 
+   }
+ul{
+    color: aliceblue;
+    float: right;
+}
